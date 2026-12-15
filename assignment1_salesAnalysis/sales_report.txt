@@ -1,0 +1,59 @@
+MAVEN ROASTERS: COFFEE SHOP SALES ANALYSIS
+
+Name: Jeylian Cruz  
+Course: MGS 3101  
+Assignment: Assignment 1 – Sales Analysis
+
+INTRODUCTION
+
+For this assignment, I analyzed the sales data of Maven Roasters, a fictional coffee shop with three locations in New York City. The dataset was downloaded from Kaggle and contains 149,116 transaction records and 11 columns. Some of the information provided includes transaction dates, times, product categories, prices, quantities sold, and store locations.
+
+The goal of this assignment was to use Python to better understand the company's sales and identify areas where the business could improve.
+
+SALES OVERVIEW
+
+Maven Roasters sold a total of 176,444 drinks at an average price of $3.05 and 23,214 pastries at an average price of $3.55. The company made $538,774.40 from drink sales and $82,315.64 from pastry sales. Together, these sales generated $621,090.04, which exceeded the $500 revenue goal.
+
+When including all product categories, the company generated a total revenue of $698,812.33.
+
+RECOMMENDATIONS
+
+1. Focus on Coffee and Tea Sales
+
+After analyzing the different product categories, I found that coffee generated the most revenue at $269,952.45, followed by tea at $196,405.95. Together, coffee and tea accounted for approximately 66.7% of the company's total revenue.
+
+I would recommend that Maven Roasters focus on keeping these products in stock since they generate most of the company's revenue. The company could also introduce special promotions or loyalty programs for coffee and tea to encourage customers to continue purchasing these products.
+
+2. Improve Employee Scheduling
+
+Based on the data, the busiest time of the day was between 10 AM and 11 AM, with 26,713 products sold during that hour across the period analyzed. Sales were also high between 8 AM and 10 AM.
+
+I would recommend scheduling more employees between 8 AM and 11 AM to help manage the higher demand. This could help reduce wait times and improve customer service. The company could also schedule fewer employees during slower hours, depending on its staffing needs, to help reduce labor costs.
+
+3. Improve Sales at the Lower Manhattan Location
+
+Out of the three locations, Hell's Kitchen generated the most revenue at $236,511.17. Astoria generated $232,243.91, while Lower Manhattan generated the least revenue at $230,057.25. The difference between the highest and lowest locations was $6,453.92.
+
+Although the difference is not extremely large, I would recommend looking into what the Hell's Kitchen location is doing differently. Understanding its marketing strategies, customer traffic, and daily operations could help the Lower Manhattan location improve its sales.
+
+QUESTIONS
+
+After completing this assignment, I still have a few questions:
+
+- Which products generate the most profit after expenses?
+- Why does the Hell's Kitchen location generate more revenue than the other locations?
+- Would offering discounts or promotions during slower hours increase sales?
+- Do certain seasons or holidays affect customer purchasing habits?
+- Is the $500 revenue goal meant to be daily revenue or total revenue?
+
+For this assignment, I used the $500 goal to measure the combined drink and pastry revenue across the entire dataset. I also categorized coffee, tea, and drinking chocolate as drinks and bakery products as pastries.
+
+CONCLUSION
+
+Overall, this assignment helped me understand how Python can be used to analyze business data and make recommendations. By looking at product sales, peak hours, and store performance, I was able to identify several ways Maven Roasters could potentially improve its sales and operations. However, having more information about expenses, customer preferences, and profit margins would allow for a more detailed analysis.
+
+DATA SOURCE
+
+Kaggle – Coffee Shop Sales (Maven Analytics)
+
+https://www.kaggle.com/code/ahmedabbas757/coffee-shop-sales/notebook
